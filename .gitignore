@@ -1,0 +1,30 @@
+# Environnement Python
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Fichiers système
+.DS_Store
+
+# Environnements et secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+
+# Bases de données DuckDB
+*.duckdb
+*.duckdb.wal

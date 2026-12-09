@@ -1,0 +1,13 @@
+
+version: 2
+
+sources:
+  - name: supply_chain_raw
+    schema: main
+    tables:
+      - name: raw_orders
+      - name: raw_products
+      - name: raw_suppliers
+      - name: raw_stock
+      - name: raw_deliveries
+      - name: raw_procurement

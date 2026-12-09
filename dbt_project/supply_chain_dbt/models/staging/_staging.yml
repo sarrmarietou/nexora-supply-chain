@@ -1,0 +1,59 @@
+
+version: 2
+
+models:
+  - name: stg_orders
+    columns:
+      - name: order_id
+        data_tests:
+          - unique
+          - not_null
+      - name: product_id
+        data_tests:
+          - not_null
+      - name: customer_id
+        data_tests:
+          - not_null
+
+  - name: stg_products
+    columns:
+      - name: product_id
+        data_tests:
+          - unique
+          - not_null
+      - name: product_name
+        data_tests:
+          - not_null
+
+  - name: stg_suppliers
+    columns:
+      - name: supplier_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_stock
+    columns:
+      - name: product_id
+        data_tests:
+          - not_null
+      - name: warehouse_id
+        data_tests:
+          - not_null
+
+  - name: stg_deliveries
+    columns:
+      - name: delivery_id
+        data_tests:
+          - unique
+          - not_null
+      - name: order_id
+        data_tests:
+          - not_null
+
+  - name: stg_procurement
+    columns:
+      - name: procurement_id
+        data_tests:
+          - unique
+          - not_null
